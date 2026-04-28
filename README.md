@@ -68,4 +68,3 @@ By applying data-driven pricing, flexible policies, and targeted promotions, hot
 ---
 
 👨‍💻 **Author:** Shivprasad Balaji Vanshete  
-📘 **Roll No:** TYB-62  
